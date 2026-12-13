@@ -1,9 +1,32 @@
-# mano — notas
+# ¿Cómo se formaron tus dedos? — notas
 
-Formato "cómo" en cadena de problemas, versión Short (unos 50 a 56 s). Armazón común en `proyectos/cadena/marco.py`.
-
-- **Estado:** animación terminada con **tiempos provisorios** (`audio/palabras.json` repartido por peso con
-  `python3 proyectos/cadena/marco.py provisoria proyectos/mano <segundos>`). Falta la voz de ElevenLabs (Agustín – Warm &
-  Expressive, Eleven v4, toma 1, generada el 13/12/2026): `procesar_voz.py original.mp3 voz.wav --sin-eq --pausa 0.3`,
-  pasar a 16 kHz mono, `transcribir.py` → `audio/palabras.json`, y volver a renderizar (todo está atado a palabras
-  con `b()`).
+- **Formato:** "cómo" en cadena de problemas (decisión del usuario del 11/12/2026: no se rige por las reglas del
+  canal), versión Short. Armazón común en `proyectos/cadena/marco.py` (tiempos, escenas con fundido y punch,
+  subtítulos, efectos al 40%, render en paralelo, `--escenas`, `--loop`).
+- **Audio:** ElevenLabs, Agustín – Warm & Expressive (Eleven v4, estabilidad 50, similitud 75), toma 1, generado el
+  13/12/2026 desde el navegador integrado (cuenta en plan Free: sin licencia comercial). `procesar_voz.py --sin-eq
+  --pausa 0.3`, 16 kHz mono y `transcribir.py` → `audio/palabras.json`.
+- **Guion (156 palabras):** tu mano → en la panza no tenías dedos → a las 5 semanas una paleta → ¿de dónde salieron
+  cinco? → no crecieron hacia afuera → cinco líneas (huesos) y carne de sobra → señal química, las células se
+  destruyen solas, miles → huecos, se borró lo del medio → los patos: otra molécula bloquea la señal, membrana →
+  yema: surcos que avanzan como olas desde tres puntos, donde chocan se dibuja la huella → única, ni un gemelo
+  idéntico → antes eran una paleta → loop.
+- **Fuentes:** paletas de las manos a las 5 semanas y dedos separados hacia las 7½–8 (EHD, UNSW Embryology; semanas
+  desde la concepción); muerte programada de las células entre los dedos por BMP, bloqueada por Gremlin en los patos
+  (Zou y Niswander 1996; Merino et al. 1999; Developmental Biology); huellas por ondas desde tres puntos (bajo la uña,
+  centro de la yema, pliegue) que se encuentran (Glover et al., Cell 2023); gemelos idénticos con huellas distintas.
+- **Huella:** campo de fase = mínimo de tres distancias (una por punto, con atraso de inicio); surcos donde
+  cos(2π·fase/λ) es alto; los frentes avanzan con un radio y las costuras (donde cambia el punto que manda) se marcan
+  en celeste en "chocaron".
+- **Transcripción:** "chocar" por "chocaron" (sustitución 1 a 1, sin efecto).
+- **Segundos clave:** pregunta ("¿de dónde salieron cinco?") a los 9,8 s; primer dato fuerte ("se destruyeron a sí
+  mismas") a los 22,6 s; la huella a los 44,0 s.
+- **Escenas:** mano abierta → rebobinado y panza (SIN DEDOS) → paleta (5 SEMANAS, 0 DEDOS, dedos fantasma, 5 y ?) →
+  flechas hacia afuera tachadas → huesos celestes (HUESOS) y carne de sobra en rojo (DE SOBRA) → lupa con células
+  con cara que se deshacen al llegar la señal (molécula violeta) → chispas de miles de células, la membrana se retira
+  (MILES, HUECOS) → goma de borrar entre los dedos (SE BORRÓ) → pato, pata palmeada, molécula escudo que rebota la
+  señal (MEMBRANA) → yema (YEMA, 3 PUNTOS, CHOCAN, TU HUELLA) → tres yemas distintas (ÚNICA) → gemelos = y huellas ≠
+  → la mano con destellos y la paleta fantasma (ERA UNA PALETA) → primer cuadro.
+- **Loop:** cierre = `d_apertura(t - TOTAL)`; diferencia media primer/último cuadro: 0,03.
+- **COLA:** 0,4 s. **Duración:** 52,0 s.
+- **Salida:** `salidas/como_se_formaron_tus_dedos.mp4`, 1080×1920, 30 fps, −14,2 LUFS (pico −2,6 dBTP).
