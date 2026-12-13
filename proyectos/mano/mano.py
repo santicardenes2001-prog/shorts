@@ -314,9 +314,9 @@ def d_panza(ctx, t):
 def d_paleta(ctx, t):
     S.fondo(ctx, t)
     mano(ctx, MX, MY + 40, 1.25, 0.0, t)
-    kartel(ctx, "5 SEMANAS", 540, 300, 84, t, T_CINCO2 - 0.15)
+    kartel(ctx, "5 SEMANAS", 540, 300, 84, t, T_CINCO2 - 0.15, t1=T_ENTONCES - 0.25)
     if t >= T_LISA:
-        sello(ctx, "0 DEDOS", 790, 560, 70, t, T_SOLO, rot=8)
+        sello(ctx, "0 DEDOS", 800, 1130, 70, t, T_SOLO, rot=8)
     if t >= T_ENTONCES - 0.1:
         # cinco dedos fantasma arriba de la paleta
         with alfa(ctx, prog(t, T_CINCO4 - 0.2, 0.3)):
@@ -627,14 +627,14 @@ def yema(ctx, x, y, sc, R, t, puntos=0.0, seam=0.0, fase=FASE, origen=ORIGEN):
 def d_yema(ctx, t):
     S.fondo(ctx, t)
     # radio de los frentes: arrancan en "tres puntos" y llenan la yema hasta "huella"
-    R = lerp(0, 560, prog(t, T_OLAS - 0.2, max(0.8, T_HUELLA - T_OLAS + 0.2), "inout"))
-    if t < T_SURCOS - 0.1:
-        R = 0
-    puntos = prog(t, T_TRES - 0.25, 0.3) * (1 - prog(t, T_HUELLA, 0.4))
+    R = lerp(0, 560, prog(t, T_SURCOS - 0.1, max(0.8, T_CHOCARON - T_SURCOS + 0.4), "inout"))
+    puntos = prog(t, T_SURCOS - 0.3, 0.3) * (1 - prog(t, T_HUELLA, 0.4))
+    puntos = max(puntos, 0.6 * pop(t, T_TRES - 0.1) * (1 - prog(t, T_HUELLA, 0.4)))
     seam = prog(t, T_CHOCARON - 0.1, 0.3) * (1 - prog(t, T_HUELLA + 0.3, 0.5))
     zoom_in = prog(t, b(15) - 0.15, 0.8, "out")
     sc = lerp(0.55, 1.0, zoom_in)
     yema(ctx, YX, lerp(1000, YY, zoom_in), sc, R, t, puntos=puntos, seam=seam)
+    kartel(ctx, "YEMA", 540, 270, 80, t, T_YEMA - 0.1, t1=T_TRES - 0.25, box=PIEL)
     kartel(ctx, "3 PUNTOS", 540, 270, 80, t, T_TRES - 0.1, t1=T_CHOCARON - 0.2)
     kartel(ctx, "CHOCAN", 540, 270, 80, t, T_CHOCARON - 0.1, t1=T_HUELLA - 0.15, box=hx("#00D6FF"))
     kartel(ctx, "TU HUELLA", 540, 270, 84, t, T_HUELLA - 0.05)
@@ -692,12 +692,12 @@ def d_gemelos(ctx, t):
 
 def d_mira(ctx, t):
     S.fondo(ctx, t)
-    k = 1.0 - 0.0
+    k = 1.0
+    mano(ctx, MX, MY, MS, k, t)
     if t >= T_ANTES - 0.1:
         g = prog(t, T_ANTES - 0.1, 0.4) * (1 - prog(t, b(21) - 0.6, 0.4))
         with alfa(ctx, g):
             mano(ctx, MX, MY + 40, 1.25, 0.0, t, fantasma=True)
-    mano(ctx, MX, MY, MS, k, t, a=1.0 - 0.45 * (prog(t, T_ANTES - 0.1, 0.4) * (1 - prog(t, b(21) - 0.6, 0.4))))
     for d in range(5):
         px, py = eje(d, 0.93)
         destello(ctx, MX + px * MS, MY + py * MS, 60, t, T_MIRA + 0.1 * d)
