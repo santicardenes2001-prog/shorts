@@ -1,0 +1,812 @@
+[
+{
+"word": "Esto",
+"start": 0.0,
+"end": 0.246
+},
+{
+"word": "es",
+"start": 0.267,
+"end": 0.424
+},
+{
+"word": "una",
+"start": 0.438,
+"end": 0.639
+},
+{
+"word": "linterna",
+"start": 0.656,
+"end": 1.081
+},
+{
+"word": "Prendida",
+"start": 1.418,
+"end": 2.022
+},
+{
+"word": "es",
+"start": 2.074,
+"end": 2.231
+},
+{
+"word": "un",
+"start": 2.245,
+"end": 2.401
+},
+{
+"word": "uno",
+"start": 2.415,
+"end": 2.616
+},
+{
+"word": "Apagada",
+"start": 2.933,
+"end": 3.493
+},
+{
+"word": "un",
+"start": 3.541,
+"end": 3.698
+},
+{
+"word": "cero",
+"start": 3.711,
+"end": 3.957
+},
+{
+"word": "Con",
+"start": 4.279,
+"end": 4.48
+},
+{
+"word": "eso",
+"start": 4.497,
+"end": 4.699
+},
+{
+"word": "se",
+"start": 4.716,
+"end": 4.873
+},
+{
+"word": "escribe",
+"start": 4.886,
+"end": 5.267
+},
+{
+"word": "cualquier",
+"start": 5.3,
+"end": 5.769
+},
+{
+"word": "mensaje",
+"start": 5.81,
+"end": 6.19
+},
+{
+"word": "Ahora",
+"start": 6.523,
+"end": 6.993
+},
+{
+"word": "haz",
+"start": 7.034,
+"end": 7.235
+},
+{
+"word": "que",
+"start": 7.252,
+"end": 7.454
+},
+{
+"word": "ese",
+"start": 7.471,
+"end": 7.672
+},
+{
+"word": "mensaje",
+"start": 7.69,
+"end": 8.07
+},
+{
+"word": "cruce",
+"start": 8.103,
+"end": 8.394
+},
+{
+"word": "el",
+"start": 8.419,
+"end": 8.576
+},
+{
+"word": "océano",
+"start": 8.589,
+"end": 8.925
+},
+{
+"word": "Atlántico",
+"start": 8.954,
+"end": 9.424
+},
+{
+"word": "Primer",
+"start": 9.764,
+"end": 10.1
+},
+{
+"word": "problema",
+"start": 10.129,
+"end": 10.733
+},
+{
+"word": "la",
+"start": 10.785,
+"end": 10.942
+},
+{
+"word": "luz",
+"start": 10.955,
+"end": 11.157
+},
+{
+"word": "se",
+"start": 11.174,
+"end": 11.331
+},
+{
+"word": "abre",
+"start": 11.344,
+"end": 11.59
+},
+{
+"word": "y",
+"start": 11.612,
+"end": 11.724
+},
+{
+"word": "se",
+"start": 11.733,
+"end": 11.89
+},
+{
+"word": "pierde",
+"start": 11.903,
+"end": 12.239
+},
+{
+"word": "Así",
+"start": 12.568,
+"end": 12.769
+},
+{
+"word": "que",
+"start": 12.787,
+"end": 12.988
+},
+{
+"word": "la",
+"start": 13.006,
+"end": 13.162
+},
+{
+"word": "metes",
+"start": 13.176,
+"end": 13.466
+},
+{
+"word": "en",
+"start": 13.492,
+"end": 13.648
+},
+{
+"word": "un",
+"start": 13.662,
+"end": 13.818
+},
+{
+"word": "hilo",
+"start": 13.832,
+"end": 14.078
+},
+{
+"word": "de",
+"start": 14.099,
+"end": 14.256
+},
+{
+"word": "vidrio",
+"start": 14.27,
+"end": 14.784
+},
+{
+"word": "fino",
+"start": 14.829,
+"end": 15.075
+},
+{
+"word": "como",
+"start": 15.096,
+"end": 15.342
+},
+{
+"word": "un",
+"start": 15.363,
+"end": 15.52
+},
+{
+"word": "pelo",
+"start": 15.533,
+"end": 15.779
+},
+{
+"word": "Rebota",
+"start": 16.101,
+"end": 16.436
+},
+{
+"word": "adentro",
+"start": 16.465,
+"end": 16.846
+},
+{
+"word": "y",
+"start": 16.879,
+"end": 16.99
+},
+{
+"word": "no",
+"start": 17.0,
+"end": 17.157
+},
+{
+"word": "se",
+"start": 17.17,
+"end": 17.327
+},
+{
+"word": "escapa",
+"start": 17.341,
+"end": 17.676
+},
+{
+"word": "Pero",
+"start": 18.005,
+"end": 18.251
+},
+{
+"word": "el",
+"start": 18.272,
+"end": 18.429
+},
+{
+"word": "vidrio",
+"start": 18.443,
+"end": 18.778
+},
+{
+"word": "se",
+"start": 18.807,
+"end": 18.964
+},
+{
+"word": "come",
+"start": 18.977,
+"end": 19.223
+},
+{
+"word": "la",
+"start": 19.245,
+"end": 19.401
+},
+{
+"word": "luz",
+"start": 19.415,
+"end": 19.616
+},
+{
+"word": "A",
+"start": 19.934,
+"end": 20.046
+},
+{
+"word": "los",
+"start": 20.055,
+"end": 20.256
+},
+{
+"word": "setenta",
+"start": 20.274,
+"end": 20.654
+},
+{
+"word": "kilómetros",
+"start": 20.687,
+"end": 21.38
+},
+{
+"word": "casi",
+"start": 21.441,
+"end": 21.687
+},
+{
+"word": "no",
+"start": 21.708,
+"end": 21.865
+},
+{
+"word": "queda",
+"start": 21.878,
+"end": 22.169
+},
+{
+"word": "nada",
+"start": 22.194,
+"end": 22.44
+},
+{
+"word": "Así",
+"start": 22.762,
+"end": 22.963
+},
+{
+"word": "que",
+"start": 22.98,
+"end": 23.182
+},
+{
+"word": "pones",
+"start": 23.199,
+"end": 23.49
+},
+{
+"word": "una",
+"start": 23.515,
+"end": 23.716
+},
+{
+"word": "caja",
+"start": 23.734,
+"end": 23.98
+},
+{
+"word": "que",
+"start": 24.001,
+"end": 24.203
+},
+{
+"word": "la",
+"start": 24.22,
+"end": 24.377
+},
+{
+"word": "vuelve",
+"start": 24.39,
+"end": 24.726
+},
+{
+"word": "a",
+"start": 24.755,
+"end": 24.867
+},
+{
+"word": "encender",
+"start": 24.876,
+"end": 25.301
+},
+{
+"word": "Para",
+"start": 25.638,
+"end": 25.884
+},
+{
+"word": "cruzar",
+"start": 25.906,
+"end": 26.241
+},
+{
+"word": "el",
+"start": 26.27,
+"end": 26.427
+},
+{
+"word": "océano",
+"start": 26.44,
+"end": 26.955
+},
+{
+"word": "necesitas",
+"start": 26.999,
+"end": 27.469
+},
+{
+"word": "unas",
+"start": 27.51,
+"end": 27.756
+},
+{
+"word": "cien",
+"start": 27.777,
+"end": 28.023
+},
+{
+"word": "Nuevo",
+"start": 28.345,
+"end": 28.635
+},
+{
+"word": "problema",
+"start": 28.661,
+"end": 29.264
+},
+{
+"word": "en",
+"start": 29.317,
+"end": 29.473
+},
+{
+"word": "el",
+"start": 29.487,
+"end": 29.644
+},
+{
+"word": "fondo",
+"start": 29.657,
+"end": 29.948
+},
+{
+"word": "del",
+"start": 29.973,
+"end": 30.174
+},
+{
+"word": "mar",
+"start": 30.192,
+"end": 30.393
+},
+{
+"word": "no",
+"start": 30.411,
+"end": 30.567
+},
+{
+"word": "hay",
+"start": 30.581,
+"end": 30.782
+},
+{
+"word": "enchufes",
+"start": 30.8,
+"end": 31.224
+},
+{
+"word": "Así",
+"start": 31.561,
+"end": 31.763
+},
+{
+"word": "que",
+"start": 31.78,
+"end": 32.16
+},
+{
+"word": "desde",
+"start": 32.193,
+"end": 32.484
+},
+{
+"word": "la",
+"start": 32.509,
+"end": 32.666
+},
+{
+"word": "costa",
+"start": 32.68,
+"end": 33.149
+},
+{
+"word": "mandas",
+"start": 33.19,
+"end": 33.525
+},
+{
+"word": "diez",
+"start": 33.555,
+"end": 33.801
+},
+{
+"word": "mil",
+"start": 33.822,
+"end": 34.023
+},
+{
+"word": "voltios",
+"start": 34.041,
+"end": 34.421
+},
+{
+"word": "por",
+"start": 34.454,
+"end": 34.655
+},
+{
+"word": "un",
+"start": 34.673,
+"end": 34.829
+},
+{
+"word": "tubo",
+"start": 34.843,
+"end": 35.089
+},
+{
+"word": "de",
+"start": 35.11,
+"end": 35.267
+},
+{
+"word": "cobre",
+"start": 35.28,
+"end": 35.571
+},
+{
+"word": "dentro",
+"start": 35.596,
+"end": 35.932
+},
+{
+"word": "del",
+"start": 35.961,
+"end": 36.162
+},
+{
+"word": "cable",
+"start": 36.18,
+"end": 36.47
+},
+{
+"word": "Y",
+"start": 36.796,
+"end": 36.908
+},
+{
+"word": "si",
+"start": 36.917,
+"end": 37.074
+},
+{
+"word": "un",
+"start": 37.087,
+"end": 37.244
+},
+{
+"word": "ancla",
+"start": 37.258,
+"end": 37.548
+},
+{
+"word": "lo",
+"start": 37.574,
+"end": 37.73
+},
+{
+"word": "corta",
+"start": 37.744,
+"end": 38.213
+},
+{
+"word": "un",
+"start": 38.254,
+"end": 38.411
+},
+{
+"word": "barco",
+"start": 38.424,
+"end": 38.715
+},
+{
+"word": "baja",
+"start": 38.74,
+"end": 38.986
+},
+{
+"word": "un",
+"start": 39.008,
+"end": 39.164
+},
+{
+"word": "gancho",
+"start": 39.178,
+"end": 39.513
+},
+{
+"word": "enorme",
+"start": 39.542,
+"end": 40.057
+},
+{
+"word": "lo",
+"start": 40.101,
+"end": 40.258
+},
+{
+"word": "pesca",
+"start": 40.272,
+"end": 40.562
+},
+{
+"word": "del",
+"start": 40.588,
+"end": 40.789
+},
+{
+"word": "fondo",
+"start": 40.806,
+"end": 41.097
+},
+{
+"word": "y",
+"start": 41.122,
+"end": 41.234
+},
+{
+"word": "lo",
+"start": 41.244,
+"end": 41.4
+},
+{
+"word": "vuelve",
+"start": 41.414,
+"end": 41.75
+},
+{
+"word": "a",
+"start": 41.779,
+"end": 41.89
+},
+{
+"word": "unir",
+"start": 41.9,
+"end": 42.146
+},
+{
+"word": "Así",
+"start": 42.468,
+"end": 42.669
+},
+{
+"word": "cruza",
+"start": 42.686,
+"end": 42.977
+},
+{
+"word": "casi",
+"start": 43.002,
+"end": 43.248
+},
+{
+"word": "todo",
+"start": 43.27,
+"end": 43.516
+},
+{
+"word": "lo",
+"start": 43.537,
+"end": 43.694
+},
+{
+"word": "que",
+"start": 43.707,
+"end": 43.909
+},
+{
+"word": "viaja",
+"start": 43.926,
+"end": 44.217
+},
+{
+"word": "entre",
+"start": 44.242,
+"end": 44.533
+},
+{
+"word": "continentes",
+"start": 44.558,
+"end": 45.117
+},
+{
+"word": "Este",
+"start": 45.466,
+"end": 45.712
+},
+{
+"word": "video",
+"start": 45.733,
+"end": 46.024
+},
+{
+"word": "también",
+"start": 46.049,
+"end": 46.429
+},
+{
+"word": "Y",
+"start": 46.762,
+"end": 46.874
+},
+{
+"word": "todo",
+"start": 46.884,
+"end": 47.13
+},
+{
+"word": "empieza",
+"start": 47.151,
+"end": 47.531
+},
+{
+"word": "con",
+"start": 47.564,
+"end": 47.766
+},
+{
+"word": "una",
+"start": 47.783,
+"end": 47.984
+},
+{
+"word": "luz",
+"start": 48.002,
+"end": 48.203
+},
+{
+"word": "que",
+"start": 48.221,
+"end": 48.422
+},
+{
+"word": "se",
+"start": 48.439,
+"end": 48.596
+},
+{
+"word": "prende",
+"start": 48.61,
+"end": 48.945
+},
+{
+"word": "y",
+"start": 48.974,
+"end": 49.086
+},
+{
+"word": "se",
+"start": 49.096,
+"end": 49.252
+},
+{
+"word": "apaga",
+"start": 49.266,
+"end": 49.557
+},
+{
+"word": "Esto",
+"start": 49.882,
+"end": 50.128
+},
+{
+"word": "es",
+"start": 50.149,
+"end": 50.306
+},
+{
+"word": "una",
+"start": 50.319,
+"end": 50.521
+},
+{
+"word": "linterna",
+"start": 50.538,
+"end": 50.963
+}
+]
