@@ -1,0 +1,782 @@
+[
+{
+"word": "Esto",
+"start": 0.0,
+"end": 0.241
+},
+{
+"word": "es",
+"start": 0.262,
+"end": 0.416
+},
+{
+"word": "tu",
+"start": 0.429,
+"end": 0.583
+},
+{
+"word": "mano",
+"start": 0.596,
+"end": 0.838
+},
+{
+"word": "Pero",
+"start": 1.159,
+"end": 1.4
+},
+{
+"word": "dentro",
+"start": 1.421,
+"end": 1.75
+},
+{
+"word": "de",
+"start": 1.779,
+"end": 1.932
+},
+{
+"word": "la",
+"start": 1.946,
+"end": 2.099
+},
+{
+"word": "panza",
+"start": 2.113,
+"end": 2.573
+},
+{
+"word": "al",
+"start": 2.614,
+"end": 2.767
+},
+{
+"word": "principio",
+"start": 2.78,
+"end": 3.417
+},
+{
+"word": "no",
+"start": 3.472,
+"end": 3.626
+},
+{
+"word": "tenías",
+"start": 3.639,
+"end": 3.968
+},
+{
+"word": "dedos",
+"start": 3.997,
+"end": 4.282
+},
+{
+"word": "A",
+"start": 4.607,
+"end": 4.717
+},
+{
+"word": "las",
+"start": 4.726,
+"end": 4.924
+},
+{
+"word": "cinco",
+"start": 4.941,
+"end": 5.226
+},
+{
+"word": "semanas",
+"start": 5.251,
+"end": 5.799
+},
+{
+"word": "tu",
+"start": 5.847,
+"end": 6.001
+},
+{
+"word": "mano",
+"start": 6.014,
+"end": 6.256
+},
+{
+"word": "era",
+"start": 6.277,
+"end": 6.474
+},
+{
+"word": "una",
+"start": 6.491,
+"end": 6.689
+},
+{
+"word": "paleta",
+"start": 6.706,
+"end": 7.035
+},
+{
+"word": "redonda",
+"start": 7.064,
+"end": 7.437
+},
+{
+"word": "Lisa",
+"start": 7.769,
+"end": 8.186
+},
+{
+"word": "sin",
+"start": 8.222,
+"end": 8.42
+},
+{
+"word": "un",
+"start": 8.437,
+"end": 8.59
+},
+{
+"word": "solo",
+"start": 8.604,
+"end": 8.845
+},
+{
+"word": "dedo",
+"start": 8.866,
+"end": 9.108
+},
+{
+"word": "Entonces",
+"start": 9.429,
+"end": 10.021
+},
+{
+"word": "de",
+"start": 10.073,
+"end": 10.226
+},
+{
+"word": "dónde",
+"start": 10.239,
+"end": 10.525
+},
+{
+"word": "salieron",
+"start": 10.55,
+"end": 10.966
+},
+{
+"word": "cinco",
+"start": 11.003,
+"end": 11.288
+},
+{
+"word": "No",
+"start": 11.613,
+"end": 11.766
+},
+{
+"word": "crecieron",
+"start": 11.78,
+"end": 12.241
+},
+{
+"word": "hacia",
+"start": 12.281,
+"end": 12.566
+},
+{
+"word": "afuera",
+"start": 12.591,
+"end": 12.92
+},
+{
+"word": "Adentro",
+"start": 13.248,
+"end": 13.621
+},
+{
+"word": "de",
+"start": 13.654,
+"end": 13.807
+},
+{
+"word": "la",
+"start": 13.821,
+"end": 13.974
+},
+{
+"word": "paleta",
+"start": 13.988,
+"end": 14.317
+},
+{
+"word": "aparecieron",
+"start": 14.346,
+"end": 14.894
+},
+{
+"word": "cinco",
+"start": 14.942,
+"end": 15.227
+},
+{
+"word": "líneas",
+"start": 15.252,
+"end": 15.757
+},
+{
+"word": "los",
+"start": 15.8,
+"end": 15.998
+},
+{
+"word": "futuros",
+"start": 16.015,
+"end": 16.388
+},
+{
+"word": "huesos",
+"start": 16.421,
+"end": 16.75
+},
+{
+"word": "Y",
+"start": 17.078,
+"end": 17.188
+},
+{
+"word": "entre",
+"start": 17.198,
+"end": 17.483
+},
+{
+"word": "línea",
+"start": 17.508,
+"end": 17.793
+},
+{
+"word": "y",
+"start": 17.818,
+"end": 17.927
+},
+{
+"word": "línea",
+"start": 17.937,
+"end": 18.398
+},
+{
+"word": "quedaba",
+"start": 18.438,
+"end": 18.811
+},
+{
+"word": "carne",
+"start": 18.843,
+"end": 19.129
+},
+{
+"word": "de",
+"start": 19.153,
+"end": 19.307
+},
+{
+"word": "sobra",
+"start": 19.32,
+"end": 19.606
+},
+{
+"word": "Esas",
+"start": 19.93,
+"end": 20.172
+},
+{
+"word": "células",
+"start": 20.193,
+"end": 20.566
+},
+{
+"word": "recibieron",
+"start": 20.598,
+"end": 21.103
+},
+{
+"word": "una",
+"start": 21.147,
+"end": 21.344
+},
+{
+"word": "señal",
+"start": 21.361,
+"end": 21.647
+},
+{
+"word": "química",
+"start": 21.672,
+"end": 22.22
+},
+{
+"word": "y",
+"start": 22.268,
+"end": 22.377
+},
+{
+"word": "se",
+"start": 22.387,
+"end": 22.541
+},
+{
+"word": "destruyeron",
+"start": 22.554,
+"end": 23.103
+},
+{
+"word": "a",
+"start": 23.15,
+"end": 23.26
+},
+{
+"word": "sí",
+"start": 23.27,
+"end": 23.423
+},
+{
+"word": "mismas",
+"start": 23.436,
+"end": 23.766
+},
+{
+"word": "Miles",
+"start": 24.094,
+"end": 24.555
+},
+{
+"word": "a",
+"start": 24.595,
+"end": 24.705
+},
+{
+"word": "propósito",
+"start": 24.714,
+"end": 25.175
+},
+{
+"word": "Donde",
+"start": 25.515,
+"end": 25.8
+},
+{
+"word": "estaban",
+"start": 25.825,
+"end": 26.374
+},
+{
+"word": "se",
+"start": 26.422,
+"end": 26.575
+},
+{
+"word": "abrieron",
+"start": 26.589,
+"end": 27.005
+},
+{
+"word": "huecos",
+"start": 27.042,
+"end": 27.371
+},
+{
+"word": "Tus",
+"start": 27.699,
+"end": 27.897
+},
+{
+"word": "dedos",
+"start": 27.914,
+"end": 28.199
+},
+{
+"word": "se",
+"start": 28.224,
+"end": 28.378
+},
+{
+"word": "separaron",
+"start": 28.391,
+"end": 28.852
+},
+{
+"word": "porque",
+"start": 28.892,
+"end": 29.221
+},
+{
+"word": "se",
+"start": 29.25,
+"end": 29.403
+},
+{
+"word": "borró",
+"start": 29.417,
+"end": 29.702
+},
+{
+"word": "lo",
+"start": 29.727,
+"end": 29.88
+},
+{
+"word": "que",
+"start": 29.894,
+"end": 30.091
+},
+{
+"word": "había",
+"start": 30.108,
+"end": 30.394
+},
+{
+"word": "en",
+"start": 30.418,
+"end": 30.572
+},
+{
+"word": "el",
+"start": 30.585,
+"end": 30.739
+},
+{
+"word": "medio",
+"start": 30.752,
+"end": 31.038
+},
+{
+"word": "Los",
+"start": 31.362,
+"end": 31.56
+},
+{
+"word": "patos",
+"start": 31.577,
+"end": 31.862
+},
+{
+"word": "reciben",
+"start": 31.887,
+"end": 32.26
+},
+{
+"word": "la",
+"start": 32.293,
+"end": 32.446
+},
+{
+"word": "misma",
+"start": 32.46,
+"end": 32.745
+},
+{
+"word": "señal",
+"start": 32.77,
+"end": 33.055
+},
+{
+"word": "Pero",
+"start": 33.38,
+"end": 33.621
+},
+{
+"word": "en",
+"start": 33.642,
+"end": 33.796
+},
+{
+"word": "sus",
+"start": 33.809,
+"end": 34.006
+},
+{
+"word": "patas",
+"start": 34.024,
+"end": 34.484
+},
+{
+"word": "otra",
+"start": 34.525,
+"end": 34.766
+},
+{
+"word": "molécula",
+"start": 34.787,
+"end": 35.204
+},
+{
+"word": "la",
+"start": 35.24,
+"end": 35.394
+},
+{
+"word": "bloquea",
+"start": 35.407,
+"end": 35.78
+},
+{
+"word": "Por",
+"start": 36.112,
+"end": 36.31
+},
+{
+"word": "eso",
+"start": 36.327,
+"end": 36.525
+},
+{
+"word": "tienen",
+"start": 36.542,
+"end": 36.871
+},
+{
+"word": "membrana",
+"start": 36.9,
+"end": 37.316
+},
+{
+"word": "Después",
+"start": 37.653,
+"end": 38.201
+},
+{
+"word": "la",
+"start": 38.249,
+"end": 38.403
+},
+{
+"word": "piel",
+"start": 38.416,
+"end": 38.657
+},
+{
+"word": "de",
+"start": 38.678,
+"end": 38.832
+},
+{
+"word": "cada",
+"start": 38.845,
+"end": 39.087
+},
+{
+"word": "yema",
+"start": 39.108,
+"end": 39.349
+},
+{
+"word": "se",
+"start": 39.37,
+"end": 39.524
+},
+{
+"word": "plegó",
+"start": 39.537,
+"end": 39.822
+},
+{
+"word": "en",
+"start": 39.847,
+"end": 40.001
+},
+{
+"word": "surcos",
+"start": 40.014,
+"end": 40.519
+},
+{
+"word": "que",
+"start": 40.563,
+"end": 40.76
+},
+{
+"word": "avanzaron",
+"start": 40.777,
+"end": 41.238
+},
+{
+"word": "como",
+"start": 41.278,
+"end": 41.519
+},
+{
+"word": "olas",
+"start": 41.54,
+"end": 41.782
+},
+{
+"word": "desde",
+"start": 41.803,
+"end": 42.088
+},
+{
+"word": "tres",
+"start": 42.113,
+"end": 42.354
+},
+{
+"word": "puntos",
+"start": 42.375,
+"end": 42.704
+},
+{
+"word": "Donde",
+"start": 43.033,
+"end": 43.318
+},
+{
+"word": "las",
+"start": 43.343,
+"end": 43.54
+},
+{
+"word": "olas",
+"start": 43.558,
+"end": 43.799
+},
+{
+"word": "chocaron",
+"start": 43.82,
+"end": 44.412
+},
+{
+"word": "se",
+"start": 44.464,
+"end": 44.618
+},
+{
+"word": "dibujó",
+"start": 44.631,
+"end": 44.96
+},
+{
+"word": "tu",
+"start": 44.989,
+"end": 45.142
+},
+{
+"word": "huella",
+"start": 45.156,
+"end": 45.485
+},
+{
+"word": "Por",
+"start": 45.813,
+"end": 46.011
+},
+{
+"word": "eso",
+"start": 46.028,
+"end": 46.226
+},
+{
+"word": "no",
+"start": 46.243,
+"end": 46.396
+},
+{
+"word": "la",
+"start": 46.41,
+"end": 46.563
+},
+{
+"word": "tiene",
+"start": 46.577,
+"end": 46.862
+},
+{
+"word": "nadie",
+"start": 46.887,
+"end": 47.172
+},
+{
+"word": "más",
+"start": 47.197,
+"end": 47.394
+},
+{
+"word": "Ni",
+"start": 47.711,
+"end": 47.865
+},
+{
+"word": "siquiera",
+"start": 47.878,
+"end": 48.295
+},
+{
+"word": "un",
+"start": 48.332,
+"end": 48.485
+},
+{
+"word": "gemelo",
+"start": 48.499,
+"end": 48.828
+},
+{
+"word": "idéntico",
+"start": 48.856,
+"end": 49.273
+},
+{
+"word": "Mira",
+"start": 49.609,
+"end": 49.851
+},
+{
+"word": "tus",
+"start": 49.872,
+"end": 50.069
+},
+{
+"word": "dedos",
+"start": 50.086,
+"end": 50.372
+},
+{
+"word": "Antes",
+"start": 50.697,
+"end": 50.982
+},
+{
+"word": "eran",
+"start": 51.007,
+"end": 51.248
+},
+{
+"word": "una",
+"start": 51.269,
+"end": 51.466
+},
+{
+"word": "paleta",
+"start": 51.484,
+"end": 51.813
+},
+{
+"word": "Esto",
+"start": 52.141,
+"end": 52.383
+},
+{
+"word": "es",
+"start": 52.404,
+"end": 52.557
+},
+{
+"word": "tu",
+"start": 52.571,
+"end": 52.724
+},
+{
+"word": "mano",
+"start": 52.738,
+"end": 52.979
+}
+]
