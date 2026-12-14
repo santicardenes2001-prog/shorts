@@ -45,10 +45,9 @@ NARRACION = [
     "Por eso no la tiene nadie más.",                                                         # b17
     "Ni siquiera un gemelo idéntico.",                                                        # b18
     "Mira tus dedos.",                                                                        # b19
-    "Antes eran una paleta.",                                                                 # b20
-    "Esto es tu mano.",                                                                       # b21
+    "Antes eran una paleta.",                                                                 # b20 (el loop sigue con b0)
 ]
-S = marco.Short(AQUI, NARRACION, cola=0.4, salida="como_se_formaron_tus_dedos.mp4")
+S = marco.Short(AQUI, NARRACION, cola=0.6, salida="como_se_formaron_tus_dedos.mp4")
 b = S.b
 TOTAL = S.TOTAL
 
@@ -260,6 +259,7 @@ T_GEMELO = b(18, "gemelo")
 T_MIRA = b(19)
 T_ANTES = b(20)
 T_PALETA20 = b(20, "paleta")
+T_FIN = b(20, fin=True)
 
 MX, MY, MS = 540, 830, 1.42        # mano del primer cuadro
 
@@ -695,13 +695,13 @@ def d_mira(ctx, t):
     k = 1.0
     mano(ctx, MX, MY, MS, k, t)
     if t >= T_ANTES - 0.1:
-        g = prog(t, T_ANTES - 0.1, 0.4) * (1 - prog(t, b(21) - 0.6, 0.4))
+        g = prog(t, T_ANTES - 0.1, 0.4) * (1 - prog(t, T_FIN - 0.1, 0.3))
         with alfa(ctx, g):
             mano(ctx, MX, MY + 40, 1.25, 0.0, t, fantasma=True)
     for d in range(5):
         px, py = eje(d, 0.93)
         destello(ctx, MX + px * MS, MY + py * MS, 60, t, T_MIRA + 0.1 * d)
-    kartel(ctx, "ERA UNA PALETA", 540, 260, 70, t, T_PALETA20 - 0.1, t1=b(21) - 0.3)
+    kartel(ctx, "ERA UNA PALETA", 540, 260, 70, t, T_PALETA20 - 0.1, t1=T_FIN)
 
 
 def d_cierre(ctx, t):
@@ -722,7 +722,7 @@ S.ESCENAS = [
     (b(17) - 0.12, d_nadie),
     (b(18) - 0.12, d_gemelos),
     (T_MIRA - 0.12, d_mira),
-    (b(21) - 0.15, d_cierre),
+    (T_FIN + 0.05, d_cierre),
 ]
 S.SIN_PUNCH = {d_panza, d_miles}
 

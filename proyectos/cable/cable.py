@@ -41,10 +41,9 @@ NARRACION = [
     "Y si un ancla lo corta, un barco baja un gancho enorme, lo pesca del fondo y lo vuelve a unir.",  # b14
     "Así cruza casi todo lo que viaja entre continentes.",                            # b15
     "Este video también.",                                                            # b16
-    "Y todo empieza con una luz que se prende y se apaga.",                           # b17
-    "Esto es una linterna.",                                                          # b18
+    "Y todo empieza con una luz que se prende y se apaga.",                           # b17 (el loop sigue con b0)
 ]
-S = marco.Short(AQUI, NARRACION, cola=0.4, salida="como_cruza_internet_el_oceano.mp4")
+S = marco.Short(AQUI, NARRACION, cola=0.5, salida="como_cruza_internet_el_oceano.mp4")
 b = S.b
 TOTAL = S.TOTAL
 
@@ -1046,8 +1045,8 @@ def estado_cierre(t):
 
 
 def d_cierre(ctx, t):
-    if t >= b(18) - 0.15:
-        d_apertura(ctx, t - TOTAL)                   # el primer cuadro (el fondo de puntos cierra solo)
+    if t >= T_APAGA:
+        d_apertura(ctx, t - TOTAL)        # apagada = primer cuadro; la voz sigue con "Esto es una linterna"                   # el primer cuadro (el fondo de puntos cierra solo)
         return
     S.fondo(ctx, t)
     on = estado_cierre(t)
