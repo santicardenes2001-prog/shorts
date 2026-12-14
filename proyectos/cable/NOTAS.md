@@ -6,10 +6,11 @@
 - **Audio:** ElevenLabs, Agustín – Warm & Expressive (Eleven v4, estabilidad 50, similitud 75), toma 1, generado el
   13/12/2026 desde el navegador integrado (cuenta en plan Free: sin licencia comercial). `procesar_voz.py --sin-eq
   --pausa 0.3`, 16 kHz mono y `transcribir.py` → `audio/palabras.json`.
-- **Guion (162 palabras):** linterna (1 y 0) → cruzar 6.000 km → la luz se abre (fibra de vidrio fina como un pelo,
+- **Guion (158 palabras; la última frase, "Esto es una linterna", se cortó el 13/12 para que no se repita al empalmar):** linterna (1 y 0) → cruzar 6.000 km → la luz se abre (fibra de vidrio fina como un pelo,
   rebota adentro) → el vidrio se come la luz (a los 70 km casi nada) → repetidor; unos cien → sin enchufes en el fondo
   → 10.000 voltios desde la costa por un tubo de cobre → ancla que corta, barco con gancho que lo pesca y lo une →
-  casi todo lo que viaja entre continentes, este video también → loop a la linterna.
+  casi todo lo que viaja entre continentes, este video también → "Y todo empieza con una luz que se prende y se
+  apaga" → el loop sigue con "Esto es una linterna".
 - **Fuentes:** repetidores cada ~70 km y ~100 en un cable de 7.000 km (Meta, vía Safeguard); alimentación de ~11 kV
   desde la estación (NEC Technical Journal); grosor de manguera y fibras del diámetro de un pelo (TeleGeography,
   FAQ); 150 a 200 cortes por año, 70–80% por pesca y anclas (ICPC); Marea, 6.600 km, a más de 17.000 pies
@@ -27,7 +28,8 @@
   del cable (COBRE) → barco y ancla (CORTE), barco cablero con pórtico y rezón, UNIDO → mapa del mundo con cables
   (CASI TODO) → celular con este video viajando por un cable (ESTE VIDEO) → linterna que se prende y se apaga →
   primer cuadro.
-- **Loop:** el cierre dibuja `d_apertura(t - TOTAL)` desde "Esto es una linterna"; diferencia media primer/último
-  cuadro sin subtítulos: 0,04.
-- **COLA:** 0,4 s. **Duración:** 49,3 s.
-- **Salida:** `salidas/como_cruza_internet_el_oceano.mp4`, 1080×1920, 30 fps, −14,3 LUFS (pico −2,9 dBTP).
+- **Loop:** el video termina en "…se prende y se apaga" (voz cortada en 47,20 s, en el silencio antes de "Esto", con
+  fundido de 15 ms) y desde "apaga" dibuja `d_apertura(t - TOTAL)`: la linterna apagada del primer cuadro. Diferencia
+  media primer/último cuadro sin subtítulos: 0,04.
+- **COLA:** 0,5 s. **Duración:** 47,7 s.
+- **Salida:** `salidas/como_cruza_internet_el_oceano.mp4`, 1080×1920, 30 fps, −14,2 LUFS (pico −2,9 dBTP).
