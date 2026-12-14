@@ -6,11 +6,12 @@
 - **Audio:** ElevenLabs, Agustín – Warm & Expressive (Eleven v4, estabilidad 50, similitud 75), toma 1, generado el
   13/12/2026 desde el navegador integrado (cuenta en plan Free: sin licencia comercial). `procesar_voz.py --sin-eq
   --pausa 0.3`, 16 kHz mono y `transcribir.py` → `audio/palabras.json`.
-- **Guion (176 palabras):** caja con agujero → dibuja lo de afuera dado vuelta → así empieza tu ojo → borrosa → lente
+- **Guion (169 palabras; el final "esto es una caja con un agujero" se cortó el 13/12 para que no se repita al empalmar):** caja con agujero → dibuja lo de afuera dado vuelta → así empieza tu ojo → borrosa → lente
   adelante (córnea) → una sola distancia → otra lente blanda que un músculo redondea → más de cien millones de
   sensores: bastones (poca luz, blanco y negro) y conos (colores) → los cables pasan por delante y salen por un punto
   sin sensores → agujero en la imagen, el cerebro lo rellena → nítido solo en el centro → el ojo salta 3 veces por
-  segundo → en cada salto se mancha y el cerebro la apaga → lo que ves es lo que tu cerebro arma → loop.
+  segundo → en cada salto se mancha y el cerebro la apaga → lo que ves es lo que tu cerebro arma → "Y todo empieza igual:" → el loop sigue con "Esto es una caja con un
+  agujero".
 - **Fuentes:** 110 a 125 millones de bastones y ~6,4 millones de conos (Webvision, NCBI); punto ciego donde salen
   ~1 millón de fibras del nervio óptico (USC iLab); ~3 sacadas por segundo (Frontiers for Young Minds); supresión
   sacádica (Wikipedia, "Saccadic masking"; J. Neurophysiol. 2016).
@@ -28,6 +29,7 @@
   pincel → borroso salvo el centro (NÍTIDO) → ojo de frente que salta y el círculo nítido que lo sigue (3 POR
   SEGUNDO) → manchas y negro con el cerebro y el interruptor (A CIEGAS, ?) → ENTRA ≠ VES y el cerebro que lo arma (LO
   ARMA) → el ojo vuelve a ser caja → primer cuadro.
-- **Loop:** cierre = `d_apertura(t - TOTAL)` desde "esto es una caja"; diferencia media primer/último cuadro: 0,04.
-- **COLA:** 0,4 s. **Duración:** 54,1 s.
-- **Salida:** `salidas/como_funciona_la_vista.mp4`, 1080×1920, 30 fps, −14,2 LUFS (pico −2,8 dBTP).
+- **Loop:** voz cortada en 51,57 s (silencio antes de "Esto"); el ojo se vuelve caja durante "Y todo empieza igual" y
+  desde ahí el cierre es `d_apertura(t - TOTAL)`. Diferencia media primer/último cuadro: 0,03.
+- **COLA:** 0,5 s. **Duración:** 52,1 s.
+- **Salida:** `salidas/como_funciona_la_vista.mp4`, 1080×1920, 30 fps, −14,1 LUFS (pico −2,8 dBTP).

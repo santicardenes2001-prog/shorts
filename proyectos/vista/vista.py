@@ -46,9 +46,9 @@ NARRACION = [
     "Quedas a ciegas un instante, y no te enteras.",                                        # b17
     "Lo que ves no es lo que entra por tus ojos.",                                          # b18
     "Es lo que tu cerebro arma.",                                                           # b19
-    "Y todo empieza igual: esto es una caja con un agujero.",                               # b20
+    "Y todo empieza igual:",                                                                # b20 (el loop sigue con b0)
 ]
-S = marco.Short(AQUI, NARRACION, cola=0.4, salida="como_funciona_la_vista.mp4")
+S = marco.Short(AQUI, NARRACION, cola=0.5, salida="como_funciona_la_vista.mp4")
 b = S.b
 TOTAL = S.TOTAL
 
@@ -465,7 +465,7 @@ T_ENTERAS = b(17, "enteras")
 T_LOQUE = b(18)
 T_ENTRA18 = b(18, "entra")
 T_ARMA = b(19, "arma")
-T_ESTO20 = b(20, "esto")
+T_FIN = b(20, fin=True)
 
 ARBOL_ALTO = 240
 XPANT = 828
@@ -783,11 +783,11 @@ def d_arma(ctx, t):
 
 
 def d_cierre(ctx, t):
-    if t >= T_ESTO20 - 0.15:
-        d_apertura(ctx, t - TOTAL)
+    if t >= T_FIN:
+        d_apertura(ctx, t - TOTAL)        # la caja del primer cuadro; la voz sigue con "Esto es una caja…"
         return
     S.fondo(ctx, t)
-    m = 1 - prog(t, b(20), max(0.5, T_ESTO20 - b(20) - 0.2), "inout")
+    m = 1 - prog(t, b(20), max(0.5, T_FIN - b(20) - 0.05), "inout")
     arbol(ctx, OBJ[0] - 40 * m, OBJ[1], lerp(0.8, 0.95, m))
     caja_ojo(ctx, m, t)
 
