@@ -16,7 +16,9 @@
   Andrew Shepherd, MD Anderson); sin señales el cerebro lo interpreta como adormecimiento y al volver hormiguea
   (BayCare); señales mezcladas que el cerebro interpreta como pinchazos y te avisan que muevas el pie (NBC News, Robert
   Daroff); apretar los nervios mucho tiempo puede dañarlos y el hormigueo los protege (WSU, Ask Dr. Universe).
-- **Personaje:** descalzo, remera verde y jean, de costado. La pierna dormida es la de arriba (la cruzada), y el
+- **Personaje:** descalzo, remera verde y jean, de costado. Corregido el 18/12 a pedido del usuario ("cuerpo demasiado
+  desproporcionado"): muslo y canilla del mismo largo (330 px), torso más ancho (240 px) con cuello, pie al 0,7 y
+  cabeza de radio 108; de pie se dibuja con las mismas medidas, achicado a 0,85. La pierna dormida es la de arriba (la cruzada), y el
   nervio aplastado está debajo de su rodilla, sobre la rodilla de abajo.
 - **Segundos clave:** "Pero tu pie nunca se durmió" a los 9,0 s; nervios a los 11,8 s; "lo aplastas" a los 21,8 s;
   pinchazos a los 40,8 s; alarma a los 42,8 s.

@@ -152,44 +152,68 @@ def pie(ctx, x, y, s=1.0, rot=0.0, col=PIEL, a=1.0, punteado=False, borde=INK):
 
 
 def cabeza(ctx, x, y, t, cara=("open", "smile", None), look=(0.4, 0)):
-    ctx.arc(x, y, 100, 0, TAU)
+    ctx.arc(x, y, 108, 0, TAU)
     rellena(ctx, PIEL, 10)
-    ctx.arc(x - 8, y - 18, 102, math.pi * 1.02, math.pi * 1.98)
+    ctx.arc(x - 8, y - 18, 110, math.pi * 1.02, math.pi * 1.98)
     ctx.close_path()
     rellena(ctx, PELO, 10)
-    carita(ctx, x + 30, y + 10, 56, 0.95, ojos=cara[0], boca=cara[1], ceja=cara[2], look=look)
+    elipse(ctx, x - 30, y + 14, 20, 28)          # oreja
+    rellena(ctx, PIEL, 7)
+    carita(ctx, x + 34, y + 10, 58, 1.0, ojos=cara[0], boca=cara[1], ceja=cara[2], look=look)
 
 
-# geometría sentado (de costado, mirando a la derecha)
-HIP = (250, 860)
-K_ABAJO = (585, 885)
-A_ABAJO = (585, 1290)
-K_ARRIBA = (610, 790)
-A_ARRIBA = (820, 1060)
-HIP2 = (250, 815)
-CABEZA = (250, 330)
+# geometría sentado (de costado, mirando a la derecha): muslo y pierna del mismo largo
+PIE_K = 0.7                  # escala del pie en el cuerpo entero
+HIP = (300, 905)
+K_ABAJO = (630, 912)
+A_ABAJO = (630, 1240)
+HIP2 = (300, 862)
+K_ARRIBA = (648, 792)
+A_ARRIBA = (812, 1075)
+CABEZA = (300, 352)
+MUSLO_W, CANILLA_W = 128, 100
 
 
 def silla(ctx):
-    rrect(ctx, 60, 870, 330, 44, 14)
+    rrect(ctx, 120, 912, 330, 44, 14)
     rellena(ctx, SILLA, 9)
-    rrect(ctx, 60, 450, 46, 464, 14)
+    rrect(ctx, 120, 500, 46, 456, 14)
     rellena(ctx, SILLA, 9)
-    for x in (80, 350):
-        rrect(ctx, x, 912, 30, 500, 10)
+    for x in (140, 410):
+        rrect(ctx, x, 954, 30, 470, 10)
         rellena(ctx, SILLA2, 8)
 
 
 def pierna(ctx, cadera, rodilla, tobillo, col, rot_pie=0.0, pie_a=1.0, pie_punteado=False, pie_col=PIEL):
-    for w, c in ((126, INK), (110, col)):
-        linea(ctx, [cadera, rodilla, tobillo])
-        trazo(ctx, c, w)
-    pie(ctx, tobillo[0], tobillo[1] + 10, 0.95, rot_pie, col=pie_col, a=pie_a, punteado=pie_punteado)
+    for extra, c in ((16, INK), (0, col)):
+        ctx.move_to(*cadera)
+        ctx.line_to(*rodilla)
+        trazo(ctx, c, MUSLO_W + extra)
+        ctx.move_to(*rodilla)
+        ctx.line_to(*tobillo)
+        trazo(ctx, c, CANILLA_W + extra)
+    pie(ctx, tobillo[0], tobillo[1] + 6, PIE_K, rot_pie, col=pie_col, a=pie_a, punteado=pie_punteado)
 
 
-def torso(ctx, top=430):
-    rrect(ctx, 150, top, 200, 470 - (top - 430), 70)
+def torso(ctx, x=300, top=500, bottom=920):
+    rrect(ctx, x - 45, top - 75, 90, 100, 30)       # cuello
+    rellena(ctx, PIEL, 9)
+    rrect(ctx, x - 120, top, 240, bottom - top, 80)
     rellena(ctx, REMERA, 10)
+
+
+def brazo_apoyado(ctx):
+    for w, c in ((92, INK), (76, REMERA2)):
+        linea(ctx, [(305, 570), (360, 750)])
+        trazo(ctx, c, w)
+    for w, c in ((78, INK), (64, PIEL)):
+        linea(ctx, [(360, 750), (585, 770)])
+        trazo(ctx, c, w)
+    for w, c in ((92, INK), (76, REMERA2)):
+        linea(ctx, [(305, 570), (350, 720)])
+        trazo(ctx, c, w)
+    ctx.arc(600, 772, 42, 0, TAU)
+    rellena(ctx, PIEL, 8)
 
 
 def sentado(ctx, t, cara=("open", "smile", None), pie_a=1.0, xray=0.0):
@@ -198,19 +222,14 @@ def sentado(ctx, t, cara=("open", "smile", None), pie_a=1.0, xray=0.0):
     pierna(ctx, HIP, K_ABAJO, A_ABAJO, JEAN2)
     torso(ctx)
     pierna(ctx, HIP2, K_ARRIBA, A_ARRIBA, JEAN, rot_pie=0.55, pie_a=pie_a)
-    # brazo apoyado
-    for w, c in ((86, INK), (72, REMERA2)):
-        linea(ctx, [(260, 500), (330, 680), (520, 740)])
-        trazo(ctx, c, w)
-    ctx.arc(540, 742, 40, 0, TAU)
-    rellena(ctx, PIEL, 8)
+    brazo_apoyado(ctx)
     cabeza(ctx, CABEZA[0], CABEZA[1] + 4 * math.sin(S.per(0.8) * t), t, cara)
 
 
 # camino del nervio en la pierna cruzada (por abajo del muslo, al costado de la rodilla y al pie)
-NERVIO_X = [(250, 360), (250, 500), (240, 820), (430, 835), (575, 838), (640, 860), (790, 1060), (860, 1120)]
+NERVIO_X = [(300, 360), (300, 560), (292, 868), (470, 850), (636, 836), (690, 866), (790, 1040), (860, 1110)]
 VENA_X = [(p[0] + 8, p[1] + 14) for p in NERVIO_X[2:]]
-APLASTE = (585, 838)
+APLASTE = (636, 838)
 
 
 def rayos(ctx, a):
@@ -298,26 +317,39 @@ def d_apertura(ctx, u):
 
 
 def parado(ctx, t, pie_a=1.0, punteado=False, cara=("open", "smile", None)):
-    hip = (250, 880)
-    torso(ctx, top=450)
-    for dx, col in ((-30, JEAN2), (30, JEAN)):
-        for w, c in ((126, INK), (110, col)):
-            linea(ctx, [(hip[0] + dx, hip[1]), (hip[0] + dx, 1310)])
+    """De pie, mismas proporciones que sentado, achicado a 0,85 para que entre."""
+    with en(ctx, 90, 110, 0.85):
+        hip = (300, 905)
+        for dx, col in ((-34, JEAN2), (34, JEAN)):
+            for extra, c in ((16, INK), (0, col)):
+                ctx.move_to(hip[0] + dx, hip[1])
+                ctx.line_to(hip[0] + dx, hip[1] + 330)
+                trazo(ctx, c, MUSLO_W + extra)
+                ctx.move_to(hip[0] + dx, hip[1] + 330)
+                ctx.line_to(hip[0] + dx, hip[1] + 640)
+                trazo(ctx, c, CANILLA_W + extra)
+            if dx < 0:
+                pie(ctx, hip[0] + dx, hip[1] + 650, PIE_K)
+            else:
+                if punteado:
+                    pie(ctx, hip[0] + dx, hip[1] + 650, PIE_K, punteado=True)
+                else:
+                    pie(ctx, hip[0] + dx, hip[1] + 650, PIE_K, a=pie_a)
+        torso(ctx)
+        for w, c in ((92, INK), (76, REMERA2)):
+            linea(ctx, [(300, 570), (310, 800), (320, 960)])
             trazo(ctx, c, w)
-        if dx < 0:
-            pie(ctx, hip[0] + dx, 1320, 0.95)
-        else:
-            pie(ctx, hip[0] + dx, 1320, 0.95, a=pie_a, punteado=punteado)
-    cabeza(ctx, 250, 350, t, cara)
+        ctx.arc(322, 985, 42, 0, TAU)
+        rellena(ctx, PIEL, 8)
+        cabeza(ctx, 300, 352, t, cara)
 
 
 def d_levanta(ctx, t):
     S.fondo(ctx, t)
     falta = t >= T_NOESTA - 0.15
-    parado(ctx, t, pie_a=0.0 if falta else 1.0, cara=("wide", "o", "worried") if falta else ("open", "smile", None))
+    parado(ctx, t, pie_a=0.0 if falta else 1.0, punteado=falta, cara=("wide", "o", "worried") if falta else ("open", "smile", None))
     if falta:
-        pie(ctx, 280, 1320, 0.95, punteado=True)
-        signo(ctx, "?", 560, 1180, 220, t, T_NOESTA - 0.1)
+        signo(ctx, "?", 640, 1200, 220, t, T_NOESTA - 0.1)
 
 
 PIE_C = (380, 900)      # tobillo del pie grande en el primer plano
@@ -441,8 +473,8 @@ def cruzado_xray(ctx, t, aplaste, sangre=1.0, senal=True, hasta=1.0, pie_a=1.0, 
     rayos(ctx, 1.0)
     # contorno de la pierna cruzada
     linea(ctx, [HIP2, K_ARRIBA, A_ARRIBA])
-    trazo(ctx, BLANCO, 126, 0.25)
-    pie(ctx, A_ARRIBA[0], A_ARRIBA[1] + 10, 0.95, 0.55, col=RAYOS, borde=BLANCO, a=lerp(0.25, 1.0, pie_a))
+    trazo(ctx, BLANCO, MUSLO_W, 0.25)
+    pie(ctx, A_ARRIBA[0], A_ARRIBA[1] + 6, PIE_K, 0.55, col=RAYOS, borde=BLANCO, a=lerp(0.25, 1.0, pie_a))
     # rodilla de abajo que aprieta
     ctx.arc(K_ABAJO[0], K_ABAJO[1], 62, 0, TAU)
     ctx.set_source_rgba(*HUESO, 0.3)
@@ -499,12 +531,12 @@ def d_sin_senal(ctx, t):
     if t >= T_NADA - 0.2:
         # globo de pensamiento: el cerebro no ve el pie
         s = pop(t, T_NADA - 0.2)
-        with en(ctx, 560, 230, s):
+        with en(ctx, 600, 230, s):
             elipse(ctx, 0, 0, 150, 100)
             rellena(ctx, BLANCO, 8)
             pie(ctx, -60, -40, 0.55, a=1 - prog(t, T_EXISTIERA - 0.2, 0.5) * 0.85)
             signo(ctx, "?", 90, 0, 90, t, T_EXISTIERA - 0.1, col=ROJO, sw=10)
-        for k, (x, y, r) in enumerate(((420, 330, 22), (370, 360, 14))):
+        for k, (x, y, r) in enumerate(((445, 320, 22), (420, 360, 14))):
             ctx.arc(x, y, r * s, 0, TAU)
             rellena(ctx, BLANCO, 6)
 
