@@ -540,7 +540,7 @@ def eventos():
         ev(TBAJA + k * (b(10, "mitad") - TBAJA) / 9, "tick", .3, f=1200 - 70 * k, d=.03)
     k = b(11, "te")
     while k < b(12) - .15:
-        ev(k, "siseo", .22, d=.22)
+        ev(k, "siseo", .22, d=.6)
         k += .39
     ev(b(12, "ascensor") - .1, "boing", .4)
     ev(b(13, "irte"), "ding", .4)
