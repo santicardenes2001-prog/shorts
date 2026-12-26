@@ -80,7 +80,7 @@ class Short:
 
     # ---------------------------------------------------------- composición
     def escena(self, t):
-        return max(k for k, (t0, _) in enumerate(self.ESCENAS) if t >= t0)
+        return max(k for k, (t0, *_) in enumerate(self.ESCENAS) if t >= t0)
 
     @staticmethod
     def _capa(ctx, fn, t):
@@ -225,7 +225,7 @@ class Short:
         if a.escenas or a.hoja:
             if a.escenas:
                 ts = []
-                for k, (t0, _) in enumerate(self.ESCENAS):
+                for k, (t0, *_) in enumerate(self.ESCENAS):
                     t1 = self.ESCENAS[k + 1][0] if k + 1 < len(self.ESCENAS) else self.TOTAL
                     ts += [t0 + 0.35, (t0 + t1) / 2, max(t0, t1 - 0.1)]
             else:
