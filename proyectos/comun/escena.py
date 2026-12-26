@@ -176,16 +176,28 @@ def voluta(ctx, x, y, largo, t, col, w=16, a=1.0, amp=26, rot=0.0, fase=0.0):
     if a <= 0.01 or largo <= 1:
         return
     c = hx(col) if isinstance(col, str) else col
-    n = 16
+    n = 18
+    izq, der = [], []
+    for k in range(n + 1):
+        q = k / n
+        px = amp * (0.3 + q) * sin(q * 7 - t * 3.2 + fase)
+        dx = amp * (0.3 + q) * 7 * cos(q * 7 - t * 3.2 + fase) / largo
+        g = w * 0.5 * (0.35 + 0.9 * sin(pi * (0.15 + 0.8 * q))) * (1 if 0 < k < n else 0.1)
+        m = math.hypot(1, dx)
+        izq.append((px - g / m, -largo * q - g * dx / m))
+        der.append((px + g / m, -largo * q + g * dx / m))
     ctx.save()
     ctx.translate(x, y)
     ctx.rotate(rot)
-    for k in range(n):
-        q0, q1 = k / n, (k + 1) / n
-        f = lambda q: (amp * (0.3 + q) * sin(q * 7 - t * 3.2 + fase), -largo * q)  # noqa: E731
-        ctx.move_to(*f(q0))
-        ctx.line_to(*f(q1))
-        trazo(ctx, c, w * (0.35 + 0.9 * sin(pi * (0.15 + 0.8 * q0))), a * (1 - q0) ** 0.7)
+    ctx.move_to(*izq[0])
+    for p in izq[1:] + der[::-1]:
+        ctx.line_to(*p)
+    ctx.close_path()
+    g = cairo.LinearGradient(0, 0, 0, -largo)
+    for q, v in ((0, 0.0), (0.12, 1.0), (0.6, 0.7), (1, 0.0)):
+        g.add_color_stop_rgba(q, *c, a * v)
+    ctx.set_source(g)
+    ctx.fill()
     ctx.restore()
 
 
@@ -294,6 +306,10 @@ def persona(ctx, x, y, s, L, md=None, mi=None, pd=None, pi_=None, inclina=0.0, c
         # torso
         ctx.save()
         ctx.rotate(inclina)
+        if L["peinado"] == "largo":
+            with en(ctx, 0, -232, 1, cabeza):
+                rrect(ctx, -90, -70, 180, 196, 50)
+                rellena(ctx, hx(L["pelo"]), 7)
         pz = L["panza"]
         ctx.move_to(-44, -152)
         ctx.curve_to(-72, -150, -66, -90, -50 - pz, -40)
@@ -314,11 +330,8 @@ def persona(ctx, x, y, s, L, md=None, mi=None, pd=None, pi_=None, inclina=0.0, c
         rellena(ctx, hx(L["piel"]), 6)
         r = 74
         with en(ctx, tiembla * sin(x + tiembla * 9), -232, 1, cabeza):
-            if L["peinado"] in ("largo", "rodete"):
-                if L["peinado"] == "largo":
-                    rrect(ctx, -r - 14, -60, 2 * r + 28, 158, 46)
-                else:
-                    ctx.arc(0, -r - 26, 34, 0, TAU)
+            if L["peinado"] == "rodete":
+                ctx.arc(0, -r - 26, 34, 0, TAU)
                 rellena(ctx, hx(L["pelo"]), 7)
             if L["peinado"] == "rulos":
                 for k in range(11):
